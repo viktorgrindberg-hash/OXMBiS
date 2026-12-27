@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: OXM BiS
+## Notes: Shows OXM's Phase 1 BiS lists in RCLootCouncil's voting frame and on item tooltips.
+## Version: 1.2.0
+## Category: Loot
+## OptionalDeps: RCLootCouncil, BigWigs, EllesmereUI
+## SavedVariables: OXMBiSDB
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+
+Data.lua
+Lists.lua
+Players.lua
+Loot.lua
+Specs.lua
+Tooltip.lua
+Column.lua
